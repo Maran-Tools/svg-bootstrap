@@ -11,7 +11,7 @@
 
     <name>SVG Bootstrap</name>
     <description>Collection of all Bootstrap SVG paths.</description>
-    <url>https://github.com/Maran23/svg-bootstrap</url>
+    <url>https://github.com/Maran-Tools/svg-bootstrap</url>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -79,7 +79,6 @@
                 <configuration>
                     <failOnError>true</failOnError>
                     <windowtitle>SVG Bootstrap API</windowtitle>
-                    <docfilessubdirs>true</docfilessubdirs>
                 </configuration>
                 <executions>
                     <execution>
@@ -131,7 +130,7 @@
     <licenses>
         <license>
             <name>MIT License</name>
-            <url>https://github.com/Maran23/svg-bootstrap/blob/master/LICENSE</url>
+            <url>https://github.com/Maran-Tools/svg-bootstrap/blob/master/LICENSE</url>
         </license>
         <license>
             <name>MIT License</name>
@@ -144,9 +143,9 @@
     </licenses>
 
     <scm>
-        <connection>scm:git:github.com/Maran23/svg-bootstrap.git</connection>
-        <developerConnection>scm:git:ssh://github.com/Maran23/svg-bootstrap.git</developerConnection>
-        <url>https://github.com/Maran23/svg-bootstrap</url>
+        <connection>scm:git:https://github.com/Maran-Tools/svg-bootstrap.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/Maran-Tools/svg-bootstrap.git</developerConnection>
+        <url>https://github.com/Maran-Tools/svg-bootstrap</url>
     </scm>
 
 </project>
