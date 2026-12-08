@@ -3,7 +3,9 @@
 A collection of all [Bootstrap](https://icons.getbootstrap.com) SVG icon paths as Java enum constants -- ready to be
 used in any Java program.
 
-![Bootstrap](https://github.com/Maran-Tools/svgnode/blob/demo/demo/library_bootstrap.webp)
+| Light                                                                                          | Dark                                                                                         |
+|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| ![Bootstrap light](https://github.com/Maran-Tools/svgnode/blob/demo/docs/bootstrap-light.webp) | ![Bootstrap dark](https://github.com/Maran-Tools/svgnode/blob/demo/docs/bootstrap-dark.webp) |
 
 ## Features
 
