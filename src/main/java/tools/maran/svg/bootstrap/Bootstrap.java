@@ -3,14 +3,14 @@ package tools.maran.svg.bootstrap;
 import tools.maran.svg.SVG;
 
 /// Bootstrap SVG Icons.
-/// Contains all Bootstrap SVG paths, which can be retrieved by calling {@link #path()} or {@link #toString()}.
+/// Contains all Bootstrap SVG paths, which can be retrieved by calling [#path()] or [#toString()].
 ///
 /// ---
 /// Copyright (C) [Bootstrap](https://icons.getbootstrap.com)
 ///
 /// SVG icons are licensed under the MIT License.
 ///
-/// [Bootstrap MIT License](https://github.com/twbs/icons/blob/main/LICENSE)
+/// - [Bootstrap MIT License](https://github.com/twbs/icons/blob/main/LICENSE)
 ///
 /// @author Marius Hanl
 public enum Bootstrap implements SVG {
